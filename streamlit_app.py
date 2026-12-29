@@ -14,7 +14,7 @@ CUSTOM_KEYS = {"formula": "formula", "ranges": "ranges", "mono": "mono",
                "direction": "direction", "assumptions": "assumptions"}
 
 
-def -> None:
+def require_password() -> None:
     """The code boxes run any code on the server, so nothing is shown without the password."""
     if S.get("signed_in"):
         return
@@ -94,7 +94,7 @@ def run_stress() -> None:
     S.results["stress"] = (meta, html)
 
 
-require_password()
+
 
 # Streamlit forgets the value of a widget that is hidden, so re-assign the custom fields on every run.
 for key in CUSTOM_KEYS:
