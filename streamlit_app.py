@@ -14,7 +14,7 @@ CUSTOM_KEYS = {"formula": "formula", "ranges": "ranges", "mono": "mono",
                "direction": "direction", "assumptions": "assumptions"}
 
 
-def require_password() -> None:
+def -> None:
     """The code boxes run any code on the server, so nothing is shown without the password."""
     if S.get("signed_in"):
         return
